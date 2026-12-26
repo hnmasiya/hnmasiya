@@ -80,7 +80,11 @@ A recruiter-facing collection of documented security labs, detection work, inves
 - **CompTIA Security+ (SY0-701) — Certified · Issued July 2026 · Valid through July 2029**
 - Cisco Junior Cybersecurity Analyst Career Path
 - Cisco Introduction to Cybersecurity
-- Introduction to AI Security
+- LLM Security Fundamentals — AI Security University · [Verify](https://aisec.university/verify/412354ef-9c26-43d9-a5f3-6ca72f92a6c4)
+- MCP Security Fundamentals — AI Security University · [Verify](https://aisec.university/verify/27a89aa8-901c-4455-8835-6d55b2a0ec06)
+- AI Security for Everyone — AI Security University · [Verify](https://aisec.university/verify/31f5ac45-dfee-4e64-99c0-ac5ea4ddab58)
+- Introduction to AI Security — AI Security University · [Verify](https://aisec.university/verify/7b4063a9-8d67-48aa-a520-d0246c8180cb)
+- AI Security & Governance — Securiti
 
 ### Google / IBM / AI
 - **Google Cybersecurity Professional Certificate** — Issued July 2023

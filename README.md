@@ -125,7 +125,7 @@ This foundation informs my security approach: **understand the environment, coll
 
 - **BSc in Computer Science** — Unicaf University · In Progress
 - **Diploma in Information Technology** — Macmaine School of Computing
-- **Diploma in PC Maintenance and Networking** — Macmaine School of Computing
+- **Coursework toward Diploma in Networking & PC Maintenance, BCE London** — Macmaine School of Computing
 
 > **Qualification accuracy:** National Diploma in ICT — Harare Polytechnic is not part of my current qualification profile and is intentionally not listed.
 

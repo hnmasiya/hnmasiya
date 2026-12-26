@@ -80,13 +80,11 @@ A recruiter-facing collection of documented security labs, detection work, inves
 - **CompTIA Security+ (SY0-701) — Certified · Issued July 2026 · Valid through July 2029**
 - Cisco Junior Cybersecurity Analyst Career Path
 - Cisco Introduction to Cybersecurity
-- GRC Fundamentals
 - Introduction to AI Security
 
 ### Google / IBM / AI
 - **Google Cybersecurity Professional Certificate** — Issued July 2023
 - **Google IT Support Professional Certificate** — Issued June 2025
-- Google AI Essentials
 - Introduction to Generative AI — Google
 - Artificial Intelligence Fundamentals — IBM
 
